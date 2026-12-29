@@ -55,7 +55,7 @@ const Product: Component = () => {
             <div class='icon'>
                 <ArrowRight2Icon />
             </div>
-            <strong class='link'>Pod Salt Bar X {state.product?.name}</strong>
+            <strong class='link'>Pod Salt {state.product?.name}</strong>
         </div>
     )
 
@@ -76,7 +76,7 @@ const Product: Component = () => {
                     <div class='info-header'>
                         <div class='sub title_hero2'>Pod Salt</div>
                         <div class='name section_title'>
-                            Pod Salt Bar X {state.product?.name}
+                            Pod Salt {state.product?.name}
                         </div>
                         <div class='sku title_small'>
                             <div class='holder'>SKU:</div>
@@ -204,7 +204,7 @@ const Product: Component = () => {
                         Salt has been crafting for over 10 years, long before
                         disposables and 'bar salts' arrived. So while everyone
                         else chases the formula, we're still the original. The
-                        authentic. That Something Extra? We Call It X.
+                        authentic. That Something Extra?
                     </p>
                 </div>
             )
