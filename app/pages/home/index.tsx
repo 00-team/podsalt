@@ -13,8 +13,8 @@ import { addAlert } from 'components/alert'
 import { HoverInp } from 'components/hoverInp'
 import { ArrowIcon, ArrowRightIcon } from 'icons/main'
 import { BEST_SELLERS, NEW_ARRIVALS, PRODUCT } from 'shared/products'
-import './style/home.scss'
 import { isMobile } from 'shared/tools'
+import './style/home.scss'
 
 const Home: Component = () => {
     const Hero: Component = () => {
@@ -467,7 +467,7 @@ const Home: Component = () => {
 
                     <div class='product-info'>
                         <div class='product-title title_small'>
-                            Pod Salt {O.name}
+                            Pod Salt PRIME {O.name}
                         </div>
                         <div class='product-price title_hero2'>
                             £ {String(O.price)}
