@@ -18,7 +18,7 @@ const Navbar: Component = () => {
     type LINK = {
         link: string
         text: string
-        unacitve?: boolean
+        unactive?: boolean
     }
     const LINKS: LINK[] = [
         {
@@ -44,7 +44,7 @@ const Navbar: Component = () => {
         {
             link: '/products',
             text: 'shop by flavour',
-            unacitve: true,
+            unactive: true,
         },
     ]
 
@@ -60,7 +60,7 @@ const Navbar: Component = () => {
                 class='nav-link title'
                 classList={{ [R.text]: true }}
                 inactiveClass=''
-                activeClass={R.unacitve ? '' : 'active'}
+                activeClass={R.unactive ? '' : 'active'}
             >
                 {R.text}
             </A>
@@ -154,7 +154,7 @@ const Navbar: Component = () => {
                             Icon={null}
                             class='title_small'
                             holder='search'
-                            acitve={!!query()}
+                            active={!!query()}
                             onInp={v => setQuery(v)}
                             inpType='text'
                             value={query()}

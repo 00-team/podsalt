@@ -24,7 +24,7 @@ export const CHERRY_COLA_ICE: PRODUCT = {
     color: '#ca020e',
     likeThisIds: [
         'host-strawberry-ice',
-        'host-cherry-ice',
+        'pod-salt-prime-cherry-ice',
         'host-lemon-soda-fizz',
         'host-gummy-bear',
     ],
@@ -102,7 +102,7 @@ export const SOUR_APPLE_ICE: PRODUCT = {
         'host-lemon-lime-ice',
         'pod-salt-prime-kiwi-guava-ice',
         'host-cucumber-lemon-ice',
-        'host-cherry-ice',
+        'pod-salt-prime-cherry-ice',
     ],
 }
 
@@ -140,7 +140,7 @@ export const RED_MOJITO: PRODUCT = {
         'host-lemon-lime-ice',
         'host-cucumber-lemon-ice',
         'pod-salt-prime-kiwi-guava-ice',
-        'host-cherry-ice',
+        'pod-salt-prime-cherry-ice',
     ],
 }
 
@@ -254,7 +254,7 @@ export const TRIPLE_BERRY_ICE: PRODUCT = {
         'host-strawberry-ice',
         'host-forest-fruit-leather',
         'host-gummy-bear',
-        'host-cherry-ice',
+        'pod-salt-prime-cherry-ice',
     ],
 }
 
@@ -322,12 +322,12 @@ export const MELON_SPLASH: PRODUCT = {
     description:
         'A vibrant blend of juicy melon flavors delivering natural sweetness and a clean, refreshing vape. Soft fruity notes and a balanced finish make it an easy all-day choice for melon lovers.',
     img: '/public/imgs/products/melon-splash.webp',
-    id: '/pod-salt-prime-melon-splash',
+    id: 'pod-salt-prime-melon-splash',
     price: 4.99,
     alt: 'Pod Salt Prime Melon Splash',
     color: '#be7a50',
     likeThisIds: [
-        '/pod-salt-prime-mango-smoothie',
+        'pod-salt-prime-mango-smoothie',
         'host-pineapple-ice',
         // 'host-peach-punch-fizz',
         'host-cactus-ice',
@@ -341,15 +341,15 @@ export const MANGO_SMOOTHIE: PRODUCT = {
     description:
         'Luscious ripe mango combines with a silky smoothie-style finish for a rich tropical experience. Sweet, juicy, and velvety from the first inhale to the last.',
     img: '/public/imgs/products/mango-smoothie.webp',
-    id: '/pod-salt-prime-mango-smoothie',
+    id: 'pod-salt-prime-mango-smoothie',
     price: 4.99,
     alt: 'Pod Salt Prime Mango Smoothie',
     color: '#f09e13',
     likeThisIds: [
-        '/pod-salt-prime-melon-splash',
+        'pod-salt-prime-melon-splash',
         'host-pineapple-ice',
         // 'host-peach-punch-fizz',
-        '/pod-salt-prime-kiwi-guava-ice',
+        'pod-salt-prime-kiwi-guava-ice',
     ],
 }
 
@@ -360,13 +360,13 @@ export const KIWI_GUAVA_ICE: PRODUCT = {
     description:
         'Tangy kiwi and sweet tropical guava create a bright fruit blend, while a crisp icy finish keeps every puff refreshing. A balanced tropical profile with just the right amount of cooling.',
     img: '/public/imgs/products/kiwi-guava-ice.webp',
-    id: '/pod-salt-prime-kiwi-guava-ice',
+    id: 'pod-salt-prime-kiwi-guava-ice',
     price: 4.99,
     alt: 'Pod Salt Prime Kiwi Guava Ice',
     color: '#8d9a4a',
     likeThisIds: [
         'host-pineapple-ice',
-        '/pod-salt-prime-mango-smoothie',
+        'pod-salt-prime-mango-smoothie',
         'host-cactus-ice',
         'host-cucumber-lemon-ice',
     ],
@@ -379,7 +379,7 @@ export const CHERRY_ICE: PRODUCT = {
     description:
         'Rich ripe cherry delivers deep fruit sweetness with a slight tart edge, while an icy finish adds freshness without overpowering the flavor. Smooth, vibrant, and refreshing throughout.',
     img: '/public/imgs/products/cherry-ice.webp',
-    id: '/pod-salt-prime-cherry-ice',
+    id: 'pod-salt-prime-cherry-ice',
     price: 4.99,
     alt: 'Pod Salt Prime Cherry Ice',
     color: '#d41f51',

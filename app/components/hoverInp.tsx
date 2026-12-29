@@ -14,7 +14,7 @@ import './style/hoverinp.scss'
 type hoverInpProps = {
     ref?: (el: HTMLInputElement) => void
     holder: string
-    acitve: boolean
+    active: boolean
     Icon: JSX.Element
 
     class?: string
@@ -119,7 +119,7 @@ export const HoverInp: Component<hoverInpProps> = P => {
             class={`hover-inp `}
             id={`${P.id || ''}`}
             classList={{
-                active: P.acitve,
+                active: P.active,
                 disabled: P.disable,
                 [P.class || '']: true,
             }}

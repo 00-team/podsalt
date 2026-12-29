@@ -76,7 +76,7 @@ const Product: Component = () => {
                     <div class='info-header'>
                         <div class='sub title_hero2'>Pod Salt</div>
                         <div class='name section_title'>
-                            od Salt PRIME {state.product?.name}
+                            Pod Salt PRIME {state.product?.name}
                         </div>
                         <div class='sku title_small'>
                             <div class='holder'>SKU:</div>

@@ -420,7 +420,7 @@ const Home: Component = () => {
 
                     <div class='input-wrapper'>
                         <HoverInp
-                            acitve={!!email()}
+                            active={!!email()}
                             onInp={v => setEmail(v)}
                             inpType='text'
                             autoCmp='email'
